@@ -1,2 +1,24 @@
-# Power-Electronics-Control-Lab-3D
-An interactive 3D virtual CHIL laboratory for power electronics, motor drives, grid-forming inverters, solid-state transformers, digital twins, and AI-assisted control design.
+# Power Electronics Control Lab 3D — Public Edition (V15.2)
+
+Author: Xuli Quan
+
+A self-contained browser-based virtual power electronics control and CHIL laboratory. This public edition runs the simulations and deterministic offline experiment assistant locally in the browser. It does not contain a cloud AI API, local LLM connector, backend server, or API-key configuration.
+
+## Run locally
+
+Open `index.html` in a current Chromium-based browser (Chrome or Edge recommended). No server or package installation is required. WebAssembly must be enabled.
+
+## Deploy using GitHub Pages
+
+1. Extract this archive and copy `index.html` and `.nojekyll` to the publishing directory of your repository. If this is an existing deployment, back up the old page first.
+2. Commit the files. Under **Settings → Pages**, select the publishing branch and folder (usually `main` and `/ (root)`).
+3. Open the published Pages URL after deployment. Do not upload the private edition, backend, credentials, or configuration files.
+
+## Security and limitations
+
+- No external script or service dependency is included. The page's Content Security Policy (CSP) prohibits network connections, unapproved scripts, and JavaScript string evaluation, while allowing WebAssembly compilation and inline styling required by the simulator.
+- The offline assistant uses built-in templates, not an LLM. Requests to modify experiments require user authorization. Local data exports are initiated by the user.
+- The inline script is authorized by its SHA-256 hash. If you edit that script, update the CSP hash; otherwise the browser should refuse to execute it. Do not remove or weaken the policy just to make modified code run.
+- Static website hosting still receives ordinary page-access requests. Browser-side JavaScript and models are visible to anyone who can access the page. Do not publish confidential code or unpublished research parameters without review.
+- This is a simulation and educational research tool, not a certified physical hardware controller. No security guarantee or comprehensive independent security audit is claimed.
+
