@@ -3,6 +3,7 @@
 Author: Xuli Quan
 
 A self-contained browser-based virtual power electronics control and CHIL laboratory. This public edition runs the simulations and deterministic offline experiment assistant locally in the browser. It does not contain a cloud AI API, local LLM connector, backend server, or API-key configuration.
+
 [![Launch Virtual Lab](https://img.shields.io/badge/Launch-Virtual%20Lab-00897B?style=for-the-badge)](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/)
 
 [![Watch Demo](https://img.shields.io/badge/Watch-Demo%20Video-red?style=for-the-badge)](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Demo.mp4)
