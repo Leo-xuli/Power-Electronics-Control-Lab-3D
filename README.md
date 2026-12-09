@@ -25,6 +25,5 @@ Open `index.html` in a current Chromium-based browser (Chrome or Edge recommende
 - This is a simulation and educational research tool, not a certified physical hardware controller. No security guarantee or comprehensive independent security audit is claimed.
 
 ## References
-
-
-
+https://ieeexplore.ieee.org/document/11597100
+https://ieeexplore.ieee.org/document/11517106
