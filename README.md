@@ -1,4 +1,4 @@
-# Power Electronics Control Lab 3D — Public Edition (V15.2)
+# Power Electronics Control Lab 3D
 
 
 A self-contained browser-based virtual power electronics control and CHIL laboratory. This public edition runs the simulations and deterministic offline experiment assistant locally in the browser. It does not contain a cloud AI API, local LLM connector, backend server, or API-key configuration.
