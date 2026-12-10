@@ -34,5 +34,3 @@ https://ieeexplore.ieee.org/document/11535610
 https://ieeexplore.ieee.org/document/10981694
 
 https://ieeexplore.ieee.org/document/11260080
-
-https://www.mdpi.com/1996-1073/14/6/1737
