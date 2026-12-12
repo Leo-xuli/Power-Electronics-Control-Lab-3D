@@ -7,7 +7,7 @@ A self-contained browser-based virtual power electronics control and CHIL labora
 
 [![Watch Demo](https://img.shields.io/badge/Watch-Demo%20Video-red?style=for-the-badge)](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Demo.mp4)
 
-[![Matrix DAB Demo](https://img.shields.io/badge/WATCH-MATRIX_DAB_DEMO-red?style=for-the-badge)](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Matrix_DAB_demo.mp4)
+[![Matrix DAB Demo](https://img.shields.io/badge/WATCH-MATRIX_DAB_DEMO-red?style=for-the-badge)](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Matrix_DAB_Demo.mp4)
 
 ## Run locally
 
