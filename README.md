@@ -24,6 +24,10 @@ Open `index.html` in a current Chromium-based browser (Chrome or Edge recommende
 - Static website hosting still receives ordinary page-access requests. Browser-side JavaScript and models are visible to anyone who can access the page. Do not publish confidential code or unpublished research parameters without review.
 - This is a simulation and educational research tool, not a certified physical hardware controller. No security guarantee or comprehensive independent security audit is claimed.
 
+## Updates
+
+This virtual control lab will be continuously updated.
+
 ## References
 https://ieeexplore.ieee.org/document/11597100
 
