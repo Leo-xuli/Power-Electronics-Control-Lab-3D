@@ -6,6 +6,9 @@ A self-contained browser-based virtual power electronics control and CHIL labora
 [![Launch Virtual Lab](https://img.shields.io/badge/Launch-Virtual%20Lab-00897B?style=for-the-badge)](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/)
 
 [![Watch Demo](https://img.shields.io/badge/Watch-Demo%20Video-red?style=for-the-badge)](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Demo.mp4)
+
+[![Matrix DAB Demo](https://img.shields.io/badge/WATCH-MATRIX_DAB_DEMO-red?style=for-the-badge)](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Matrix_DAB_demo.mp4)
+
 ## Run locally
 
 Open `index.html` in a current Chromium-based browser (Chrome or Edge recommended). No server or package installation is required. WebAssembly must be enabled.
@@ -35,7 +38,6 @@ This virtual control lab will be continuously updated.
 - Online controller and plant parameter tuning through a CCS-style Watch Window and configurable component parameters.
 - Added a three-phase single-stage Matrix DAB experiment with closed-loop control and online disturbance testing.
 
-[![Matrix DAB Demo](https://img.shields.io/badge/WATCH-MATRIX_DAB_DEMO-red?style=for-the-badge)](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Matrix_DAB_demo.mp4)
 
 ## References
 https://ieeexplore.ieee.org/document/11597100
