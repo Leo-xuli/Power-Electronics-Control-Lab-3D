@@ -28,6 +28,15 @@ Open `index.html` in a current Chromium-based browser (Chrome or Edge recommende
 
 This virtual control lab will be continuously updated.
 
+**12/11/2026 — Major Update**
+
+- Unified switching-level solver with fully editable demo circuits and hierarchical subsystems.
+- Expanded component library with electrical devices, logic blocks, and measurement probes.
+- Online controller and plant parameter tuning through a CCS-style Watch Window and configurable component parameters.
+- Added a three-phase single-stage Matrix DAB experiment with closed-loop control and online disturbance testing.
+
+[![Matrix DAB Demo](https://img.shields.io/badge/WATCH-MATRIX_DAB_DEMO-red?style=for-the-badge)](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Matrix_DAB_demo.mp4)
+
 ## References
 https://ieeexplore.ieee.org/document/11597100
 
