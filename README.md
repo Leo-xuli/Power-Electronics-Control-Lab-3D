@@ -27,18 +27,6 @@ Open `index.html` in a current Chromium-based browser (Chrome or Edge recommende
 - Static website hosting still receives ordinary page-access requests. Browser-side JavaScript and models are visible to anyone who can access the page. Do not publish confidential code or unpublished research parameters without review.
 - This is a simulation and educational research tool, not a certified physical hardware controller. No security guarantee or comprehensive independent security audit is claimed.
 
-## Updates
-
-This virtual control lab will be continuously updated.
-
-**12/11/2026 — Major Update**
-
-- Unified switching-level solver with fully editable demo circuits and hierarchical subsystems.
-- Expanded component library with electrical devices, logic blocks, and measurement probes.
-- Online controller and plant parameter tuning through a CCS-style Watch Window and configurable component parameters.
-- Added a three-phase single-stage Matrix DAB experiment with closed-loop control and online disturbance testing.
-
-
 ## References
 https://ieeexplore.ieee.org/document/11597100
 
@@ -49,3 +37,15 @@ https://ieeexplore.ieee.org/document/11535610
 https://ieeexplore.ieee.org/document/10981694
 
 https://ieeexplore.ieee.org/document/11260080
+
+
+## Updates
+
+This virtual control lab will be continuously updated.
+
+**12/11/2026 — Major Update**
+
+- Unified switching-level solver with fully editable demo circuits and hierarchical subsystems.
+- Expanded component library with electrical devices, logic blocks, and measurement probes.
+- Online controller and plant parameter tuning through a CCS-style Watch Window and configurable component parameters.
+- Added a three-phase single-stage Matrix DAB experiment with closed-loop control and online disturbance testing.
