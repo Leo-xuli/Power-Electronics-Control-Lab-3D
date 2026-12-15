@@ -49,3 +49,10 @@ This virtual control lab will be continuously updated.
 - Expanded component library with electrical devices, logic blocks, and measurement probes.
 - Online controller and plant parameter tuning through a CCS-style Watch Window and configurable component parameters.
 - Added a three-phase single-stage Matrix DAB experiment with closed-loop control and online disturbance testing.
+
+**12/14/2026 — Major Update**
+
+- **Digital Twin:** Current-prediction-based fault diagnosis for 2L/3L/5L inverters, with automatic fault synchronization and state correction.
+- **SST:** Simplified circuit configuration, global and individual cell references, independent HVDC/LVDC/load steps, and additional HVDC waveforms.
+- **C Code:** Explicit control references, gains, and constants with bidirectional parameter synchronization.
+- **UI & Guide:** Streamlined settings, improved project compatibility, and updated documentation.
