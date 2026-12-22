@@ -6,9 +6,7 @@ Build a switching circuit, edit its C controller and inspect the closed-loop res
 
 [Watch the lab demo](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Demo.mp4) · [Watch the Matrix DAB demo](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Matrix_DAB_Demo.mp4)· [Watch the VCHIL_CHIL_Demo](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/VCHIL_CHIL_Demo.mp4)
 
-## Updates
-
-**V22.1 · Dual-DSP CHIL**
+## Dual-DSP CHIL
 
 Run the controller and plant on two TI F28379D boards and compare captured waveforms with Virtual CHIL. Try the PWM Buck, motor drive, GFM and dual-inverter examples. The [step-by-step guide](#dual-dsp-setup) covers downloads, installation, USB connection order, wiring and your first run.
 
