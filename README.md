@@ -210,3 +210,12 @@ This is a research and teaching platform for controlled bench experiments. Deskt
 - **SST** — Simplified circuit configuration, global and individual cell references, independent HVDC/LVDC/load steps, and additional HVDC waveforms.
 - **C Code** — Explicit control references, gains, and constants with bidirectional parameter synchronization.
 - **UI & Guide** — Streamlined settings, improved project compatibility, and updated documentation.
+
+**12/22/2026 — Major Update**
+
+- Dual-DSP CHIL — Run the controller and plant model independently on two TI F28379D boards.
+- DSP Deployment — Compile and download C code directly from the browser without CCS IDE.
+- Physical Oscilloscope — Capture hardware feedback and compare waveforms with Virtual CHIL.
+- Online Tuning — Adjust PWM frequency and duty cycle during single-DSP experiments.
+- New Experiments — Added dual-DSP examples for Buck converters, motor drives, GFM inverters, and parallel grid-connected inverters.
+- Documentation — Added a detailed setup guide covering software installation, hardware wiring, configuration, and step-by-step CHIL experiments.
