@@ -193,7 +193,7 @@ This is a research and teaching platform for controlled bench experiments. Deskt
 - <https://ieeexplore.ieee.org/document/10981694>
 - <https://ieeexplore.ieee.org/document/11260080>
 
-## Earlier updates
+## All updates
 
 **12/11/2026 — Major Update**
 
