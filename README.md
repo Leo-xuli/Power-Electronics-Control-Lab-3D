@@ -4,7 +4,7 @@ Build a switching circuit, edit its C controller and inspect the closed-loop res
 
 **[Launch Virtual Lab](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/)** · **[Download for Windows](https://github.com/Leo-xuli/Power-Electronics-Control-Lab-3D/releases)**
 
-[Watch the lab demo](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Demo.mp4) · [Watch the Matrix DAB demo](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Matrix_DAB_Demo.mp4)
+[Watch the lab demo](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Demo.mp4) · [Watch the Matrix DAB demo](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Matrix_DAB_Demo.mp4)· [Watch the Matrix DAB demo](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/VCHIL_CHIL_Demo.mp4)
 
 ## Updates
 
