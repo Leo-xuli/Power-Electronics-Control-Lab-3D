@@ -2,7 +2,7 @@
 
 Build a switching circuit, edit its C controller and inspect the closed-loop response in your browser. To try controller hardware-in-the-loop (CHIL) on a bench, run the controller on one TI F28379D and the plant model on a second board.
 
-**[Launch Virtual Lab](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/)** · **[Download for Windows](https://github.com/Leo-xuli/Power-Electronics-Control-Lab-3D/releases)**
+**[Launch Virtual Lab](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/)** · **[Download for Windows](https://github.com/Leo-xuli/Power-Electronics-Control-Lab-3D/raw/refs/heads/main/PECLab3D-v22.1-Windows.zip)**
 
 [Watch the lab demo](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Demo.mp4) · [Watch the Matrix DAB demo](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/Matrix_DAB_Demo.mp4)· [Watch the VCHIL_CHIL_Demo](https://leo-xuli.github.io/Power-Electronics-Control-Lab-3D/VCHIL_CHIL_Demo.mp4)
 
@@ -31,7 +31,7 @@ Run the controller and plant on two TI F28379D boards and compare captured wavef
 
 ### 1. Download and extract
 
-1. Go to [Releases](https://github.com/Leo-xuli/Power-Electronics-Control-Lab-3D/releases), expand **v22.1 → Assets** and download **`PECLab3D-v22.1-Windows-EN.zip`**. The repository ZIP and automatic **Source code** links contain the website. The named attachment includes the local service, generators, scripts, tests and examples.
+1. Download [PECLab3D-v22.1-Windows.zip](https://github.com/Leo-xuli/Power-Electronics-Control-Lab-3D/raw/refs/heads/main/PECLab3D-v22.1-Windows.zip) directly from this repository. The package includes the local service, generators, scripts, tests and examples.
 2. On 64-bit Windows choose **Extract All** into a writable folder such as `D:\PECLab`. You can also use C: or E:. Confirm that `index.html`, `Setup_DSP.bat`, `Restart_DSP_Lab.bat`, `C2000_Deployment` and `Examples` are together. Use the top-level setup script.
 3. Keep both boards disconnected during installation. Reuse working tool installations. Skip the Arduino tools. This workflow uses independent TI tools without the CCS IDE.
 
@@ -179,7 +179,7 @@ After a confirmed stop, power down both assemblies and remove the PWM jumper for
 
 ## Deployment and scope
 
-GitHub Pages serves the static `index.html`. Publish the README file alongside it and keep existing media. Select the appropriate publishing branch and folder under **Settings → Pages**. Distribute the clean Windows package separately as a release asset. Keep credentials, target files, device IDs, local settings, logs and private projects out of public uploads.
+GitHub Pages serves the static `index.html`. Publish the README file alongside it and keep existing media. Select the appropriate publishing branch and folder under **Settings → Pages**. Keep the Windows ZIP in the repository root and update both download links if its filename changes. Keep credentials, target files, device IDs, local settings, logs and private projects out of public uploads.
 
 The public simulator and its template-based offline assistant run locally in the browser. The static page blocks network connections and authorizes its inline script by hash. If you edit that script, update the CSP hash. The Windows lab enables local hardware operations through its separate loopback service. Treat any public browser code and release source as visible to readers.
 
@@ -211,9 +211,9 @@ This is a research and teaching platform for controlled bench experiments. Deskt
 
 **12/22/2026 — Major Update**
 
-- Dual-DSP CHIL — Run the controller and plant model independently on two TI F28379D boards.
-- DSP Deployment — Compile and download C code directly from the browser without CCS IDE.
-- Physical Oscilloscope — Capture hardware feedback and compare waveforms with Virtual CHIL.
-- Online Tuning — Adjust PWM frequency and duty cycle during single-DSP experiments.
-- New Experiments — Added dual-DSP examples for Buck converters, motor drives, GFM inverters, and parallel grid-connected inverters.
-- Documentation — Added a detailed setup guide covering software installation, hardware wiring, configuration, and step-by-step CHIL experiments.
+- **Dual-DSP CHIL** — Run the controller and plant model independently on two TI F28379D boards.
+- **DSP Deployment** — Compile and download C code directly from the browser without CCS IDE.
+- **Physical Oscilloscope** — Capture hardware feedback and compare waveforms with Virtual CHIL.
+- **Online Tuning** — Adjust PWM frequency and duty cycle during single-DSP experiments.
+- **New Experiments** — Added dual-DSP examples for Buck converters, motor drives, GFM inverters, and parallel grid-connected inverters.
+- **Documentation** — Added a detailed [setup guide](#dual-dsp-setup) covering software installation, hardware wiring, configuration, and step-by-step CHIL experiments.
